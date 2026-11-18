@@ -234,7 +234,11 @@ def build_database(source_dir, output_db, limit=None, do_gzip=True):
         # Status active check
         status_upper = (lic_status or sh_info.get("status", "")).upper()
         mode_upper = (mode or "").upper()
-        is_active = 0 if ("ABANDONED" in status_upper or "ABANDONED" in mode_upper or "REC CERT" in status_upper) else 1
+        # The AER writes these licence statuses without a space ("RecCertified", "RecExempt"):
+        # the site is reclaimed (or exempt from it), so the well is not active.
+        status_key = status_upper.replace(" ", "")
+        is_reclaimed = "RECCERT" in status_key or "RECEXEMPT" in status_key
+        is_active = 0 if ("ABANDONED" in status_upper or "ABANDONED" in mode_upper or is_reclaimed) else 1
 
         records_to_insert.append((
             uwi,
