@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "latest_db_version": 20261101,
-  "release_date": "2026-11-04",
-  "total_wells": 540994,
+  "latest_db_version": 20261201,
+  "release_date": "2026-12-03",
+  "total_wells": 542384,
   "deltas": [
     {
       "from": 20260901,
@@ -17,16 +17,23 @@
       "url": "https://raw.githubusercontent.com/caddie23/wellpad-data/main/deltas/delta_20261001_20261101.json.gz",
       "sha256": "0d6bf62614824f714f5f9bfb4191bf8c1654fd20bb2b3e69d5faaa6baa403926",
       "size_bytes": 1136572
+    },
+    {
+      "from": 20261101,
+      "to": 20261201,
+      "url": "https://raw.githubusercontent.com/caddie23/wellpad-data/main/deltas/delta_20261101_20261201.json.gz",
+      "sha256": "81db67a29f9ee4ada5dcd0a23746ad92381b79034b0ee3309b8c63e6288928b4",
+      "size_bytes": 13073162
     }
   ],
   "full_db": {
-    "version": 20261101,
-    "url": "https://github.com/caddie23/wellpad-data/releases/download/v20261101/wellpad_wells.db.gzip",
-    "sha256": "ca8139cf05cc450a9491961bcac9ba7fa95040e7691e1adc234876be42254d2b",
-    "size_bytes": 24059958
+    "version": 20261201,
+    "url": "https://github.com/caddie23/wellpad-data/releases/download/v20261201/wellpad_wells.db.gzip",
+    "sha256": "9836bb1d746ee7d32d720182546e6744231bb2429b3dca5a02e32becd30f1783",
+    "size_bytes": 22394307
   },
   "delta_url": "https://raw.githubusercontent.com/caddie23/wellpad-data/main/delta_latest.json.gz",
-  "delta_from_version": 20261001,
-  "delta_sha256": "0d6bf62614824f714f5f9bfb4191bf8c1654fd20bb2b3e69d5faaa6baa403926",
-  "delta_size_bytes": 1136572
+  "delta_from_version": 20261101,
+  "delta_sha256": "81db67a29f9ee4ada5dcd0a23746ad92381b79034b0ee3309b8c63e6288928b4",
+  "delta_size_bytes": 13073162
 }
